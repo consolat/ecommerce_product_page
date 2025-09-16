@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <script src="index.js" defer></script>
+  <link rel="stylesheet" href="styles.css">
+  <title>Frontend Mentor | E-commerce product page</title>
+  </style>
+</head>
+<body>
+   <div class="nav_overlay"></div>
+  <header>
+    <div class="hero_section">
+      <!--Navbar Section-->
+      <nav class="navbar flex">
+        <button class="hamburger_btn">
+            <img src="images/icon-menu.svg" class="hamburger_icon" alt>
+            <img src="images/icon-close.svg" class="close_icon"
+              style="display: none;">
+          </button>
+          
+          <div class="logo_container">
+            <img src="images/logo.svg" class="logo">
+          </div>
+          
+          <ul class="nav_links flex">
+            <li class="nav_item"><a class="nav_link" href>Collections</a></li>
+            <li class="nav_item"><a class="nav_link" href>Men</a></li>
+            <li class="nav_item"><a class="nav_link" href>Women</a></li>
+            <li class="nav_item"><a class="nav_link" href>About</a></li>
+            <li class="nav_item"><a class="nav_link" href>Contact</a></li>
+          </ul>
+
+           <div class="cart_container flex">
+            <img src="images/icon-cart.svg" alt="" class="cart">
+            <span id="id_cart" class="orange-color">0</span>        
+          </div>
+
+          <div class="empty_cart">
+              <h3>Cart</h3>
+              <hr>
+              <div class="center_text flex">
+                <p>Your cart is empty.</p>
+              </div>
+          </div>
+
+          <div class="notification">
+            <h3>Cart</h3>
+            <hr>
+            <div class="item flex">
+            <img src="images/image-product-1.jpg" class="img_item" alt="" >
+            <div>
+              <p>Fall Limited Edition Sneakers</p>
+              <div class="flex">
+                <p id="item_price" class="gray-color">125>$*</p>
+                <p id="getNumber"></p>
+                <p id="result" class="bold_text"></p>          
+              </div>             
+            </div>             
+          </div>
+            <hr>
+            <button class="checkOutBtn orange-bg">Check out</button>
+          </div>
+
+          <div class="profile_container">
+            <img src="images/image-avatar.png" alt="" class="avatar">
+          </div>
+
+        </nav>
+    </div>
+  </header>
+
+  <hr class="hr">
+    <div class="product_section">
+      <div class="carousel">
+        <div class="slide active">
+          <div class="image_box">
+            <img id="main_image" src="images/image-product-1.jpg" alt="" class="img_carousel">  
+          </div>
+        
+          <div class="controllers flex">
+                <button class="left-btn">
+                  <img src="images/icon-previous.svg" alt>
+                </button>
+
+                <button class="right-btn">
+                  <img src="images/icon-next.svg" alt>
+                </button>
+          </div>
+        </div>
+
+        <div class="slide">
+             <div class="image_box">
+            <img src="images/image-product-2.jpg" alt="" class="img_carousel">  
+          </div>
+        
+          <div class="controllers flex">
+                <button class="left-btn">
+                  <img src="images/icon-previous.svg" alt>
+                </button>
+                <button class="right-btn">
+                  <img src="images/icon-next.svg" alt>
+                </button>
+          </div>
+        </div>
+
+        <div class="slide">
+             <div class="image_box">
+            <img src="images/image-product-3.jpg" alt="" class="img_carousel">  
+          </div>
+        
+          <div class="controllers flex">
+                <button class="left-btn">
+                  <img src="images/icon-previous.svg" alt>
+                </button>
+                <button class="right-btn">
+                  <img src="images/icon-next.svg" alt>
+                </button>
+          </div>
+        </div>
+
+        <div class="slide">
+             <div class="image_box">
+            <img src="images/image-product-4.jpg" alt="" class="img_carousel">  
+          </div>
+        
+          <div class="controllers flex">
+                <button class="left-btn">
+                  <img src="images/icon-previous.svg" alt>
+                </button>
+                <button class="right-btn">
+                  <img src="images/icon-next.svg" alt>
+                </button>
+          </div>
+        </div>
+
+      </div>
+      <div class="container">
+        <h3 class="uppercase gray-color">Sneaker Company</h3>
+        <h2> Fall Limited Edition Sneakers</h2>
+        <p class="gray-color">       
+        These low-profile sneakers are your perfect casual
+         wear companion.
+         Featuring a durable rubber outer sole, they’ll
+         withstand everything the weather can offer.
+        </p>
+
+        <div class="price grid">
+          <div class="box1">
+            <span>$125</span>
+          <button>50%</button>
+          </div>
+
+          <div class="box2">
+            <p class="delete">$250.00</p>
+          </div>                
+        </div>
+
+        <div class="btn_group">
+          <button class="counterBtn flex">
+            <img src="images/icon-minus.svg" alt="" class="minusBtn">
+            <p id="counter">0</p>
+            <img src="images/icon-plus.svg " alt="" class="plusBtn">
+        </button>
+
+        <button class="addBtn orange-bg flex" >
+          <img src="images/icon-cart.svg" alt="">
+          <p>Add to Cart      
+          </p>
+        </button>
+      
+      </div>
+      </div>
+      
+    </div>
+
+       <div class="item_selector flex">
+         <div class="item">
+          <button class="btnbox">
+            <img src="images/image-product-1.jpg" alt="" class="img_item active">  
+          </button>
+            
+          </div>
+
+          <div class="item">
+            <button class="btnbox">
+              <img src="images/image-product-2.jpg" alt="" class="img_item">  
+            </button>
+            
+          </div>
+
+          <div class="item">
+            <button class="btnbox">
+              <img src="images/image-product-3.jpg" alt="" class="img_item">  
+            </button>
+            
+          </div>
+          
+          <div class="item">
+            <button class="btnbox">
+              <img src="images/image-product-4.jpg" alt="" class="img_item">  
+            </button>          
+          </div>
+        
+      </div>
+  
+
+  
+</body>
+</html>
